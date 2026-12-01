@@ -3,7 +3,7 @@
 The current suite has **182 Python tests** and a native C++ test executable.
 The [GitHub Actions workflow](https://github.com/guhanp09/npuforge/actions/workflows/ci.yml)
 builds the package and runs formatting checks, tests, examples and packaging on
-Ubuntu and macOS. Hosted checks passed on both platforms on 27 October 2026;
+Ubuntu and macOS. Hosted checks passed on both platforms;
 the workflow page contains the current run status and downloadable reports.
 
 ## Tested configurations
